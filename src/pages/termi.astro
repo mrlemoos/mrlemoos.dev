@@ -182,6 +182,22 @@ const apple = `<svg viewBox="0 0 814 1000" aria-hidden="true"><path fill="curren
         </div>
       </section>
 
+      <section class="crt-preview section" aria-labelledby="crt-title">
+        <div class="wrap crt-heading reveal">
+          <div>
+            <p class="eyebrow">CRT mode / macOS</p>
+            <h2 id="crt-title">Old-school glow.<br /><span class="c-dim">Present-day work.</span></h2>
+          </div>
+          <p class="crt-description">Curved glass. Phosphor glow. Scanlines.<br />Your terminal, with a little history.<br /><span>Switch on CRT in ⌘,.</span></p>
+        </div>
+        <figure class="crt-capture reveal">
+          <a href="/termi/crt-desktop.jpg" target="_blank" rel="noopener" aria-label="Open the full-size screenshot of Termi with CRT enabled">
+            <img src="/termi/crt-desktop.jpg" srcset="/termi/crt-desktop-small.jpg 1200w, /termi/crt-desktop.jpg 2400w" sizes="(min-width: 1600px) 1600px, 100vw" alt="Termi running Codex with CRT enabled: curved edges, scanlines and glowing text over Liberty Leading the People" width="2400" height="1558" loading="lazy" decoding="async" />
+          </a>
+          <figcaption class="wrap crt-caption"><span>Captured in Termi. CRT enabled.</span><span>View full size <span aria-hidden="true">↗</span></span></figcaption>
+        </figure>
+      </section>
+
       <section class="wrap section glass-preview" aria-labelledby="glass-title">
         <div class="head reveal">
           <p class="eyebrow">Glass mode</p>
@@ -558,6 +574,21 @@ const apple = `<svg viewBox="0 0 814 1000" aria-hidden="true"><path fill="curren
       @keyframes rise { from { opacity: 0; transform: translateY(16px); filter: blur(6px); } }
 
       /* ── the window ──────────────────────────── */
+      .crt-preview { max-width: 1600px; margin-inline: auto; }
+      .crt-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 48px; }
+      .crt-heading h2 { font-size: clamp(36px, 5vw, 64px); line-height: 1.08; letter-spacing: -.045em; }
+      .crt-description { color: var(--muted); font: 13px/1.9 "Geist Mono", monospace; margin: 0 0 4px; }
+      .crt-description > span { display: inline-block; margin-top: 12px; color: var(--fg); }
+      .crt-capture { margin: 0; }
+      .crt-capture a { display: block; cursor: zoom-in; }
+      .crt-capture a:focus-visible { outline: 2px solid #d6ae77; outline-offset: 6px; }
+      .crt-capture img { display: block; width: 100%; height: auto; }
+      .crt-caption { display: flex; justify-content: space-between; gap: 20px; padding-block: 20px; border-bottom: 1px solid var(--line-2); color: var(--muted); font: 11px/1.6 "Geist Mono", monospace; }
+      @media (max-width: 700px) {
+        .crt-heading { display: block; margin-bottom: 28px; }
+        .crt-description { margin-top: 24px; font-size: 12px; }
+        .crt-caption { font-size: 10px; gap: 12px; }
+      }
       .glass-preview figure { margin: 40px 0 0; }
       .glass-preview img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 24px 80px #0005; }
       .glass-preview figcaption { margin-top: 18px; text-align: center; }
