@@ -4,6 +4,8 @@ Galicia's rubberduck, spec, breakdown and find-rc workflows adapt Matt Pocock's 
 
 Terse draws inspiration from Julius Brussee's Caveman skill, https://github.com/JuliusBrussee/caveman. Galicia uses its own wording and branding; no Caveman runtime or logo included.
 
+The layout-shift workflow draws inspiration from [Emil Kowalski's layout stability prompt](https://x.com/emilkowalski/status/2127799873571336547). Galicia uses its own wording and verification steps.
+
 Logo is an original simplified rendition of Galicia's coat of arms, described by Xunta de Galicia: https://www.xunta.gal/es/o-escudo. This project has no institutional affiliation.
 
 ## Matt Pocock licence

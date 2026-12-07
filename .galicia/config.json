@@ -11,7 +11,8 @@
     "rubberduck",
     "spec",
     "breakdown",
-    "find-rc"
+    "find-rc",
+    "layout-shift"
   ],
   "cadence": "batch",
   "hooks": true
