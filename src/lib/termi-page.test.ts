@@ -3,6 +3,9 @@ import { describe, expect, it } from 'vitest';
 
 const page = readFileSync(new URL('../pages/termi.astro', import.meta.url), 'utf8');
 describe('Termi product page', () => {
+  it('links the official Product Hunt badge to the Termi listing', () => {
+    expect(page).toMatch(/<a\b[^>]*href="https:\/\/www\.producthunt\.com\/products\/termi-3\/"[^>]*>\s*<img\b[^>]*src="https:\/\/api\.producthunt\.com\/widgets\/embed-image\/v1\/featured\.svg\?post_id=1350659&amp;theme=light"[^>]*alt="[^"]+Product Hunt[^"]*"[^>]*\/?>\s*<\/a>/);
+  });
   it('markets the native session and command controls without overstating approval support', () => {
     expect(page).toContain('Liquid Glass');
     expect(page).toContain('Claude Code and Codex');
